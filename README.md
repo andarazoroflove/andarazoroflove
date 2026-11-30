@@ -1,6 +1,6 @@
 
-- 👀 I like building things with Gemini and I on't give a toss if you don't like it, 
-(may as well stop being sore about it, its going to make your "coding" job/hobby obsolete)
+- 👀 I like building things with Gemini and I don't give a toss if you don't like it.  
+  (you may as well stop being sore about it, its going to make your "coding" job/hobby obsolete)
 - 💞️ I’m not looking to collaborate on anything, especially not "crypto."
 - 📫 How to reach me? Send me a message here or better yet, don't.
 
