@@ -1,5 +1,5 @@
 - 👋 Hi, I’m adam.
-- 👀 I’'ve been a software hacking nerd since the 90's and now I'm a radio network admin.
+- 👀 Yes, I like making things with AI, and no I don't give a toss if you don't like it.
 - 💞️ I’m not looking to collaborate on anything, especially not "crypto."
 - 📫 How to reach me? Send me a message here or better yet, don't.
 
